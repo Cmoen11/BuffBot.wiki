@@ -5,6 +5,12 @@ This feature allows you to let Buffbot take control and manage your channels for
 `!flagChan`
 This function will flag your game up with the channel, so you can flag channel for this game.
 
+`!flagChan free`
+This function will flag the channel as free to ALL games.. It will delete previous flags.
+
+`!removeFlags`
+This function will remove all flags from the channel.
+
 `!patrol`
 This function will start Buffbot patrolling voice channels and moving members to correct channels.
  
