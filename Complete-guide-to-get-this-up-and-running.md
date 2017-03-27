@@ -4,7 +4,6 @@
 - Open terminal.. you have some pip install(s) to do!
 - pip install libffi-dev
 - pip install discord.py[voice]
-- pip install discord.py[voice]
 - pip install youtube-dl
 - pip install dataset
 - pip install simpleeval
