@@ -10,3 +10,6 @@
 <br>
 Finally download the latest files from the project and open your terminal and write python main.py
 
+- Now add your bot token in the file located botconfig/__init__.py
+
+
