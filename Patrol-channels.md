@@ -1,0 +1,10 @@
+This feature allows you to let Buffbot take control and manage your channels for you. This feature will go through every voice channel and it'll check each members current game status and will move members to correct channels for you. 
+
+### Basic usage is:
+
+`!flagChan`
+This function will flag your game up with the channel, so you can flag channel for this game.
+
+`!patrol`
+This function will start Buffbot patrolling voice channels and moving members to correct channels.
+ 
