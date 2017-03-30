@@ -2,7 +2,7 @@ The currency feature rewards active users with coins they can spend on minigames
 in the channel. 
 
 To start the BuffBot coins flowing, there are some conditions that need to be met. 
-<br> **Conditions**
+<br> **Conditions:**
 * You must be in a channel
 * There must be at least one member in a channel to start the flow of coins. 
 
