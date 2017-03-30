@@ -1,6 +1,6 @@
 These features allow you to let Buffbot take control and manage your channels for you. This feature will go through every voice channel and it'll check each members current game status and will move members to correct channels for you. 
 
-You can find the implementation of these features in [database.py](https://github.com/Cmoen11/BuffBot/blob/master/BuffBot/database.py) and [commands.py](https://github.com/Cmoen11/BuffBot/blob/master/BuffBot/commands.py)  
+You can find the implementation of these features in [database.py](https://github.com/Cmoen11/BuffBot/blob/master/BuffBot/database.py) and [voice.py](https://github.com/Cmoen11/BuffBot/blob/master/BuffBot/voice.py)  
 
 ### Basic usage is:
 
