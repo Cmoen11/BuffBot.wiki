@@ -11,7 +11,7 @@ The implementation of the refactored functions can be found in [commandsRefactor
 
 _*replacing bot.say("x") with return statements._
 
-## Database functionality
+## Database 
 The setUp() function clears the relevant table, to avoid conflicts while testing. Then the function inserts a row in the into the table restricted games which will be used in the actual unit test.
 The actual test simply compares the value inserted in setUp(), with a specified game title.  
 
