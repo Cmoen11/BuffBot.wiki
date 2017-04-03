@@ -11,4 +11,10 @@ The implementation of the refactored functions can be found in [commandsRefactor
 
 _*replacing bot.say("x") with return statements._
 
+## Database functionality
+The setUp() function clears the relevant table, to avoid conflicts while testing. Then the function inserts a row in the into the table restricted games which will be used in the actual unit test.
+The actual test simply compares the value inserted in setUp(), with a specified game title.  
 
+The implemenation of the unit tests for the database functions, can be found in [dbUnitTests.py](https://github.com/Cmoen11/BuffBot/blob/master/BuffBot/dbUnitTest.py)
+
+Currently this unit test only test the flag_gaming_channel() and get_flagged_games() functions.  
