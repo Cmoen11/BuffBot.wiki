@@ -10,16 +10,15 @@
 <br>
 
 For mac people!
-`shell`
-`pip install discord.py[voice]`
-`pip install youtube-dl`
-`pip install dataset`
-`pip install simpleeval`
-`brew install ffmpeg`
-`brew install opus`
-`brew install libffi`
-`brew install libsodium`
-`And then open up python3.6 package and run Install Certificates.command`
+`pip install discord.py[voice]`<br>
+`pip install youtube-dl`<br>
+`pip install dataset`<br>
+`pip install simpleeval`<br>
+`brew install ffmpeg`<br>
+`brew install opus`<br>
+`brew install libffi`<br>
+`brew install libsodium`<br>
+`And then open up python3.6 package and run Install Certificates.command`<br>
 
 Finally download the latest files from the project and open your terminal and write python main.py
 
