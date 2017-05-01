@@ -10,7 +10,8 @@
 <br>
 
 For mac people!
-´´´
+
+´´´shell
 pip install discord.py[voice]
 pip install youtube-dl
 pip install dataset
