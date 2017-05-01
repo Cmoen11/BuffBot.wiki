@@ -9,7 +9,7 @@
 - pip install simpleeval
 <br>
 
-For mac people!
+For mac people!<br>
 `pip install discord.py[voice]`<br>
 `pip install youtube-dl`<br>
 `pip install dataset`<br>
