@@ -17,4 +17,4 @@ The actual test simply compares the value inserted in setUp(), with a specified 
 
 The implemenation of the unit tests for the database functions, can be found in [dbUnitTests.py](https://github.com/Cmoen11/BuffBot/blob/master/BuffBot/dbUnitTest.py)
 
-Currently this unit test only test the flag_gaming_channel() and get_flagged_games() functions.  
+Currently this file contains extensive unittests for flag_gaming_channel, flagged_games, and test_get_rich_users. 
