@@ -25,7 +25,7 @@ We support tons of sources for music, including Youtube, soundclould .. <a href=
 <th>!timeleft </th><th> output the amount of seconds left of current track.</th>
 </table>
 
-For some commands for the administrators of the bot..
+Commands for the administrators of the bot..
 <table>
 <tr><th>!next</th><th>Will force to the next song without voting</th></tr>
 <tr><th>!stop</th><th>Stops song from playing </th></tr>
