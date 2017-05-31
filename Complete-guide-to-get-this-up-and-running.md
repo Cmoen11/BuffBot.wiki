@@ -5,14 +5,12 @@
 - pip install libffi-dev
 - pip install discord.py[voice]
 - pip install youtube-dl
-- pip install dataset
 - pip install simpleeval
 <br>
 
 For mac people!<br>
 `pip install discord.py[voice]`<br>
 `pip install youtube-dl`<br>
-`pip install dataset`<br>
 `pip install simpleeval`<br>
 `brew install ffmpeg`<br>
 `brew install opus`<br>
