@@ -19,3 +19,5 @@ Usergroups | # |
 --- | ---
 Everyone | Everyone in the channel, default usergroup
 Restricted | Restricted accsess. default the owner of the bot
+
+As you can see many of these commands are restricted to the owner of the bot, which are the admin(s) in the server. You can find the logic for authenticating permissions [here](https://github.com/Cmoen11/BuffBot/blob/master/BuffBot/global_methods.py) 
