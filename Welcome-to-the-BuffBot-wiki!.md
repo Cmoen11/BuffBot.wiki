@@ -1,4 +1,3 @@
-# Welcome to the BuffBot wiki!
 Here you will find documentation for the entire project. This includes a general walkthrough of the functions and a detailed installation guide.
 
 Please include these elements in your wiki page: 
