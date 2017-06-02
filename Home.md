@@ -6,7 +6,7 @@ What feature. Description
 
 How the feature is implemented.
 
-Why the feature is implemented.
+Why the feature is implemented, may simply refer to an issue. 
 
 The actual implementetion of the feature should be referenced and linked in the wiki page.
 Example;
